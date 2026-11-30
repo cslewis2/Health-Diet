@@ -1,5 +1,5 @@
 '''user input of blood pressure readings,weight and BMI
-all misc prints/commented out stuff deleted. '''
+all misc prints/commented out stuff maybe deleted. '''
 
 import csv
 import os.path
