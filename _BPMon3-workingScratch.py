@@ -1,4 +1,4 @@
-'''user input of blood pressure readings,weight and BMI
+'''user input of LOTS OF BLLLOOOOD  blood pressure readings,weight and BMI
 all misc prints/commented out stuff maybe deleted. '''
 
 import csv
